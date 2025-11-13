@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=McLaren&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* 
+
+- Line heights
+Default: 1
+
+- Spacing System (px)
+2 / 4 / 8 / 12 / 16 / 24 / 32 / 48 / 64 / 80 / 96 / 128
+
+- Font weight
+Default:400
+
+---02 Colors
+- Primary:#e67e22
+- Tints:
+- Accents:
+- Greys
+#555
+
+Image: Unsplash
+
+-- 05 Shadows
+
+-- 06 Border-Radius
+
+-- 07 WhiteSpace
+
+*/
+
+
+
+
+
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Segoe UI';
+}
+
+body{
+   font-family: sans-serif;
+   line-height: 1;
+   font-weight: 400;
+   color: #555;
+   overflow-x:hidden;
+   
+}
+html{
+   /* font-size: 10px; */
+   /* Percentage of user's browser font-size setting */
+   /* 10px / 16px = 0.625 (62.5%) */
+   font-size: 62.5%;
+   overflow-x:hidden;
+
+   /* Does not work on safari and microsoft edge */
+   scroll-behavior:smooth;
+}
