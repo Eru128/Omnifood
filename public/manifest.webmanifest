@@ -1,0 +1,10 @@
+{
+    "icons":[
+        {"src": "./andriod-icon.png",
+        "type": "image/png", "sizes":"192×192 "}
+    ],
+    "icons":[
+        {"src": "./favicon -1.png",
+        "type": "image/png", "sizes":"512×512 "}
+    ]
+}

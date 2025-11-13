@@ -1,0 +1,31 @@
+import React from 'react';
+import { BrowserRouter as Router, Route, Switch, Link } from 'react-router-dom';
+
+// Import your components
+import Home from './Home';
+import Services from './Services';
+import Help from './Help';
+
+function App() {
+  return (
+    <Router>
+      {/* Navigation Links */}
+      <nav>
+        <ul>
+          <li><Link to="/">Home</Link></li>
+          <li><Link to="/services">Services</Link></li>
+          <li><Link to="/help">Help</Link></li>
+        </ul>
+      </nav>
+
+      {/* Define Routes */}
+      <Switch>
+        <Route path="/" exact component={Home} />
+        <Route path="/services" component={Services} />
+        <Route path="/help" component={Help} />
+      </Switch>
+    </Router>
+  );
+}
+
+export default App;
